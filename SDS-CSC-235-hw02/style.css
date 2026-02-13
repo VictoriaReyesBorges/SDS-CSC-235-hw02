@@ -1,0 +1,72 @@
+.flipper-section{
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    
+}
+
+.bill-section{
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    
+}
+
+.island-section{
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    
+}
+
+.sex-section{
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    
+}
+
+.year-section{
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    
+}
+
+.body_mass-section{
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    
+}
+
+.bodymass_sex-section{
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.flipper_vs_bill-section{
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.year_island-section{
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+
+.highlighted{
+  background-color: #ADD8E6; 
+}
+
+.shadow-word {
+    text-shadow: 2px 2px 5px  lightpink; 
+}
+
+.shadow-word2 {
+    text-shadow: 2px 2px 5px  #B19CD7; 
+}

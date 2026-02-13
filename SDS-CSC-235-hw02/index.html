@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <!-- Linking css -->
+    <link rel="stylesheet" href="style.css">
+    <title>HW02</title>
+
+</head>
+<body>
+
+    <div>
+        <p>Click on the headers for a pop of color!</p>
+        <h1><span id="shadow-word" onclick="textShadow()">Palmers Penguins</span></h1>
+        <h2><span id="shadow-word12" onclick="textShadow12()">Sypnosis</span></h2>
+        <div id="js-box" onmouseover="addHighlight()" onmouseout="removeHighlight()"> 
+            <p>The dataset used in this analysis comes from the Palmer Station Long-Term Ecological Research (LTER) program in Antarctica and was collected by Dr. Kristen Gorman. It contains morphological measurements for three penguin species (Adelie, Chinstrap, and Gentoo) collected between 2007 and 2009. Variables include bill length, bill depth, flipper length, body mass, sex, island, and year of observation. Because the data were collected from a single research location and only include three species, the results may not generalize to all penguin populations worldwide.
+            </p> 
+        </div> 
+        <p> Raw Data Source: <a href="https://allisonhorst.github.io/palmerpenguins/">Palmers Penguins Github page</a>
+        </p> 
+
+    </div>
+
+
+
+
+    <div>
+        <h2><span id="boom" onclick="boom()">Distribution and Frequency Visualizations</span></h2>
+        <h3><span id="shadow-word3" onclick="textShadow3()">Flipper Length</span></h3>
+    </div>
+
+    <div class="flipper-section">
+        <!-- <h3>Flipper Length</h3> -->
+        <img src="flipper_length.png" width="500" />
+   
+        <div class="flipper-text">
+            <h3> Summary Statistics </h3>
+            <ul>
+                <li>Min: 172.0</li>
+                <li>1st Q: 190.0</li>
+                <li>Median: 197.0</li>
+                <li>Mean: 200.9</li>
+                <li>3rd Q: 213.0</li>
+                <li>Max: 231.0</li>
+            </ul>
+    
+        </div>
+    </div>
+
+    <div>
+        <h3><span id="shadow-word4" onclick="textShadow4()">Bill Length</span></h3>
+    </div>
+
+    <div class="bill-section">
+        <!-- <h3>Flipper Length</h3> -->
+        <img src="bill_length.png" width="500" />
+   
+        <div class="flipper-text">
+            <h3> Summary Statistics </h3>
+            <ul>
+                <li>Min: 32.10</li>
+                <li>1st Q: 39.23</li>
+                <li>Median: 44.5</li>
+                <li>Mean: 44.5</li>
+                <li>3rd Q: 48.50</li>
+                <li>Max: 59.60</li>
+            </ul>
+    
+        </div>
+    </div>
+
+    <div>
+        <h3><span id="shadow-word5" onclick="textShadow5()">Island</span></h3>
+    </div>
+
+    <div class="island-section">
+        <!-- <h3>Flipper Length</h3> -->
+        <img src="island.png" width="500" />
+   
+        <div class="island-text">
+            <h3> Summary Statistics </h3>
+            <ul>
+                <li>Biscoe: 168</li>
+                <li>Dream: 124</li>
+                <li>Torgersen: 52</li>
+            </ul>
+    
+        </div>
+    </div>
+
+    <div>
+        <h3><span id="shadow-word6" onclick="textShadow6()">Sex</span></h3>
+    </div>
+
+    <div class="sex-section">
+        <!-- <h3>Flipper Length</h3> -->
+        <img src="sex.png" width="500" />
+   
+        <div class="island-text">
+            <h3> Summary Statistics </h3>
+            <ul>
+                <li>Female: 165</li>
+                <li>Male: 168</li>
+                <li>N/A: 11</li>
+            </ul>
+    
+        </div>
+    </div>
+
+    <div>
+        <h3><span id="shadow-word7" onclick="textShadow7()">Year</span></h3>
+    </div>
+
+    <div class="year-section">
+        <!-- <h3>Flipper Length</h3> -->
+        <img src="year.png" width="500" />
+   
+        <div class="year-text">
+            <h3> Summary Statistics </h3>
+            <ul>
+                <li>Min: 2007</li>
+                <li>1st Q: 2007</li>
+                <li>Median:2008</li>
+                <li>Mean:2008</li>
+                <li>3rd Q: 2009</li>
+                <li>Max: 2009</li>
+            </ul>
+    
+        </div>
+    </div>
+
+    <div>
+        <h3><span id="shadow-word8" onclick="textShadow8()">Body Mass</span></h3>
+    </div>
+
+    <div class="body_mass-section">
+        <!-- <h3>Flipper Length</h3> -->
+        <img src="body_mass.png" width="500" />
+   
+        <div class="year-text">
+            <h3> Summary Statistics </h3>
+            <ul>
+                <li>Min: 2700</li>
+                <li>1st Q: 3550</li>
+                <li>Median:4050</li>
+                <li>Mean:4202</li>
+                <li>3rd Q: 4750</li>
+                <li>Max: 6300</li>
+            </ul>
+    
+        </div>
+    </div>
+
+    <div>
+        <h2><span id="hi" onclick="hi()">Relationship Between Variables</span></h2>
+    </div>
+
+    <div>
+        <h3><span id="shadow-word9" onclick="textShadow9()">Body Mass and Sex</span></h3>
+    </div>
+    <div class="bodymass_sex-section">
+
+        <img src="bodymass_sex.png" width="500" />
+
+        <div class="bodymass_sex-text">
+            <h3> Hypothesis </h3>
+            <ul>
+                <li>Male penguins tend to have a greater body mass than female penguins. In the graph, we can see that the male penguins data is right skewed when the body mass increases. We can also see that female penguins' data is mostly found in the right, indicating a lower body mass. </li>
+            </ul>
+    
+        </div>
+    </div>
+
+
+    <div>
+        <h3><span id="shadow-word10" onclick="textShadow10()">Flipper and Bill Length</span></h3>
+    </div>
+
+    <div class="flipper_vs_bill-section">
+        <img src="flipper_vs_bill.png" width="500" />
+        <div class="flipper_vs_bill-text">
+            <h3> Hypothesis </h3>
+            <ul>
+                <li>There is a positive, linear relationship between bill length and flipper length. In the graph, as bill length increases so does flipper length. The data is increasing linearly because we can draw a line across the data points.</li>
+            </ul>
+    
+        </div>
+    </div>
+
+    <div>
+        <h3><span id="shadow-word11" onclick="textShadow11()">Year and Island</span></h3>
+    </div>
+    <div class="year_island-section">
+    
+        <img src="year_island.png" width="500" />
+        <h3> Hypothesis </h3>
+            <ul>
+                <li>There is an increase of penguins between the years 2007-2009 in Biscoe Island. In the graph, we can observe that Biscoe Island's population (red portion) increases as the years increase.</li>
+            </ul>
+    
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+<!-- Linking js -->
+<script src="index.js"></script>
+</body>
+
+</html>
